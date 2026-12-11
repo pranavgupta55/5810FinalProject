@@ -1,0 +1,58 @@
+{
+  "device": "Apple M4, 16 GB",
+  "torch": "2.15.0",
+  "cpu_threads": 4,
+  "input": "1x3x960x960",
+  "rows": [
+    {
+      "name": "Grid CNN, original head",
+      "params_M": 0.981253,
+      "gflops": 31.3288704,
+      "cpu_ms": 243.58250002842396,
+      "mps_ms": 38.06341695599258
+    },
+    {
+      "name": "Grid CNN, dense head",
+      "params_M": 1.183973,
+      "gflops": 36.6418944,
+      "cpu_ms": 294.2394589772448,
+      "mps_ms": 47.64804209116846
+    },
+    {
+      "name": "Plain ViT-tiny",
+      "params_M": 6.418949,
+      "gflops": 89.3942784,
+      "cpu_ms": 262.65195896849036,
+      "mps_ms": 69.74079192150384
+    },
+    {
+      "name": "TinyViT-5M",
+      "params_M": 2.633573,
+      "gflops": 49.28435712,
+      "cpu_ms": 546.206166036427,
+      "mps_ms": 71.41666696406901
+    },
+    {
+      "name": "PVTv2-b0",
+      "params_M": 1.628485,
+      "gflops": 44.9897472,
+      "cpu_ms": 536.9617498945445,
+      "mps_ms": 57.66895902343094
+    },
+    {
+      "name": "DEIMv2 Pico",
+      "params_M": 1.545779,
+      "gflops": 11.5973336,
+      "cpu_ms": 251.25033303629607,
+      "mps_ms": 44.17541599832475
+    },
+    {
+      "name": "D-FINE-N",
+      "params_M": 3.770421,
+      "gflops": 15.8898648,
+      "cpu_ms": 311.0940830083564,
+      "mps_ms": null,
+      "mps_error": "Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead."
+    }
+  ]
+}

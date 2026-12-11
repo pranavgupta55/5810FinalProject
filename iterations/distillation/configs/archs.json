@@ -1,0 +1,82 @@
+{
+  "stock-n": {
+    "width": 0.25,
+    "depth": 0.5,
+    "reg_max": 16,
+    "params": 2590035,
+    "gflops_640": 6.5,
+    "yaml": "configs/archs/stock-n.yaml"
+  },
+  "2p6M-default": {
+    "width": 0.264,
+    "depth": 0.5,
+    "reg_max": 4,
+    "params": 2573186,
+    "gflops_640": 5.896,
+    "yaml": "configs/archs/2p6M-default.yaml"
+  },
+  "2p6M-deep": {
+    "width": 0.231,
+    "depth": 1.0,
+    "reg_max": 4,
+    "params": 2605107,
+    "gflops_640": 5.893,
+    "yaml": "configs/archs/2p6M-deep.yaml"
+  },
+  "2p6M-p2": {
+    "width": 0.307,
+    "depth": 0.5,
+    "reg_max": 4,
+    "params": 2614211,
+    "gflops_640": 8.932,
+    "yaml": "configs/archs/2p6M-p2.yaml"
+  },
+  "260k-default": {
+    "width": 0.079,
+    "depth": 0.5,
+    "reg_max": 4,
+    "params": 263760,
+    "gflops_640": 0.723,
+    "yaml": "configs/archs/260k-default.yaml"
+  },
+  "260k-deep": {
+    "width": 0.069,
+    "depth": 1.0,
+    "reg_max": 4,
+    "params": 263027,
+    "gflops_640": 0.697,
+    "yaml": "configs/archs/260k-deep.yaml"
+  },
+  "260k-p2": {
+    "width": 0.092,
+    "depth": 0.5,
+    "reg_max": 4,
+    "params": 260977,
+    "gflops_640": 1.184,
+    "yaml": "configs/archs/260k-p2.yaml"
+  },
+  "26k-default": {
+    "width": 0.024,
+    "depth": 0.5,
+    "reg_max": 4,
+    "params": 40898,
+    "gflops_640": 0.161,
+    "yaml": "configs/archs/26k-default.yaml"
+  },
+  "26k-deep": {
+    "width": 0.024,
+    "depth": 1.0,
+    "reg_max": 4,
+    "params": 48351,
+    "gflops_640": 0.185,
+    "yaml": "configs/archs/26k-deep.yaml"
+  },
+  "26k-p2": {
+    "width": 0.024,
+    "depth": 0.5,
+    "reg_max": 4,
+    "params": 31894,
+    "gflops_640": 0.341,
+    "yaml": "configs/archs/26k-p2.yaml"
+  }
+}

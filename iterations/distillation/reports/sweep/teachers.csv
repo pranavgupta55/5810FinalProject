@@ -1,0 +1,6 @@
+run,arch,mode,res,params,gflops,map50,map50_95,cpu_ms,mps_ms
+teacher-n-160,teacher (YOLO11n),teacher,160,2604883,0.407,0.2799,0.1184,6.92,5.31
+teacher-n-320,teacher (YOLO11n),teacher,320,2604883,1.63,0.5599,0.3306,14.7,5.44
+teacher-n-480,teacher (YOLO11n),teacher,480,2604883,3.679,0.7091,0.4677,25.47,5.69
+teacher-n-640,teacher (YOLO11n),teacher,640,2604883,6.567,0.7803,0.546,42.44,7.43
+teacher-n-960,teacher (YOLO11n),teacher,960,2604883,14.949,0.8393,0.6078,89.28,15.64

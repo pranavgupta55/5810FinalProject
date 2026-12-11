@@ -1,0 +1,384 @@
+[0m01s] loaded 300 val + 32 calibration images
+[0m01s] [1/12] tinyvit-e60-c1 torch
+[0m23s]   tinyvit-e60-c1 fp32: mAP50 0.9123 mAP50-95 0.6259 (22s)
+[0m40s]   tinyvit-e60-c1 fp16: mAP50 0.9123 mAP50-95 0.6263 (17s)
+[1m04s]   tinyvit-e60-c1 w8: mAP50 0.9104 mAP50-95 0.6251 (24s)
+[1m29s]   tinyvit-e60-c1 w4: mAP50 0.0778 mAP50-95 0.0400 (25s)
+[2m21s]   tinyvit-e60-c1 w8a8: mAP50 0.4831 mAP50-95 0.2557 (53s)
+[2m21s] [2/12] tinyvit-e60-c2 torch
+[2m49s]   tinyvit-e60-c2 fp32: mAP50 0.9109 mAP50-95 0.6220 (28s)
+[3m08s]   tinyvit-e60-c2 fp16: mAP50 0.9105 mAP50-95 0.6219 (18s)
+[3m34s]   tinyvit-e60-c2 w8: mAP50 0.9088 mAP50-95 0.6204 (26s)
+[3m57s]   tinyvit-e60-c2 w4: mAP50 0.0349 mAP50-95 0.0167 (23s)
+[4m49s]   tinyvit-e60-c2 w8a8: mAP50 0.2723 mAP50-95 0.1335 (52s)
+[4m49s] [3/12] vit-e60-c1 torch
+[5m06s]   vit-e60-c1 fp32: mAP50 0.7795 mAP50-95 0.3779 (17s)
+[5m21s]   vit-e60-c1 fp16: mAP50 0.7792 mAP50-95 0.3774 (15s)
+[5m44s]   vit-e60-c1 w8: mAP50 0.7784 mAP50-95 0.3786 (23s)
+[6m07s]   vit-e60-c1 w4: mAP50 0.6580 mAP50-95 0.2890 (23s)
+[6m46s]   vit-e60-c1 w8a8: mAP50 0.7751 mAP50-95 0.3726 (39s)
+[6m46s] [4/12] vit-e60-c2 torch
+[7m08s]   vit-e60-c2 fp32: mAP50 0.7816 mAP50-95 0.3741 (22s)
+[7m23s]   vit-e60-c2 fp16: mAP50 0.7814 mAP50-95 0.3736 (15s)
+[7m45s]   vit-e60-c2 w8: mAP50 0.7801 mAP50-95 0.3746 (22s)
+[8m07s]   vit-e60-c2 w4: mAP50 0.6633 mAP50-95 0.2857 (22s)
+[8m43s]   vit-e60-c2 w8a8: mAP50 0.7690 mAP50-95 0.3690 (36s)
+[8m43s] [5/12] pvt-e60-c1 torch
+[9m02s]   pvt-e60-c1 fp32: mAP50 0.9324 mAP50-95 0.6253 (19s)
+[9m15s]   pvt-e60-c1 fp16: mAP50 0.9324 mAP50-95 0.6250 (13s)
+[9m33s]   pvt-e60-c1 w8: mAP50 0.9319 mAP50-95 0.6246 (18s)
+[9m52s]   pvt-e60-c1 w4: mAP50 0.7761 mAP50-95 0.4510 (18s)
+[10m36s]   pvt-e60-c1 w8a8: mAP50 0.9326 mAP50-95 0.6237 (45s)
+[10m36s] [6/12] pvt-e60-c2 torch
+[10m55s]   pvt-e60-c2 fp32: mAP50 0.9359 mAP50-95 0.6251 (18s)
+[11m09s]   pvt-e60-c2 fp16: mAP50 0.9359 mAP50-95 0.6248 (14s)
+[11m27s]   pvt-e60-c2 w8: mAP50 0.9358 mAP50-95 0.6239 (18s)
+[11m46s]   pvt-e60-c2 w4: mAP50 0.8067 mAP50-95 0.4702 (19s)
+[12m29s]   pvt-e60-c2 w8a8: mAP50 0.9324 mAP50-95 0.6218 (43s)
+[12m29s] [7/12] tinyvit-e60-c1 onnx
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`...
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py:148: UserWarning: The tensor attributes self.backbone.net.stages_1.blocks.1.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.4.attn.attention_bias_cache['cpu'], self.backbone.net.stages_1.blocks.0.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.2.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.5.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.0.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.3.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.1.attn.attention_bias_cache['cpu'] were assigned during export. Such attributes must be registered as buffers using the `register_buffer` API (https://pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module.register_buffer).
+  next(self.gen)
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+[12m32s]   exported ort-fp32.onnx
+[12m32s]   built int8 dynamic
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.2.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.2.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.3.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.3.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.4.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.4.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.5.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.5.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1334' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1334' with rank 1
+[13m11s]   built int8 static (QDQ)
+[13m11s]   tinyvit-e60-c1 ort-fp32: evaluating
+[13m26s]     60/300 images
+[13m41s]     120/300 images
+[13m56s]     180/300 images
+[14m11s]     240/300 images
+[14m27s]     300/300 images
+[14m34s]   tinyvit-e60-c1 ort-fp32: mAP50 0.9123 mAP50-95 0.6259 274 ms/img (4 threads) 13.7 MB (83s)
+[14m34s]   tinyvit-e60-c1 ort-int8-dyn: evaluating
+[14m50s]     60/300 images
+[15m05s]     120/300 images
+[15m20s]     180/300 images
+[15m35s]     240/300 images
+[15m49s]     300/300 images
+[15m56s]   tinyvit-e60-c1 ort-int8-dyn: mAP50 0.9138 mAP50-95 0.6273 264 ms/img (4 threads) 8.6 MB (82s)
+[15m56s]   tinyvit-e60-c1 ort-int8-st: evaluating
+[16m10s]     60/300 images
+[16m24s]     120/300 images
+[16m38s]     180/300 images
+[16m52s]     240/300 images
+[17m06s]     300/300 images
+[17m10s]   tinyvit-e60-c1 ort-int8-st: mAP50 0.4862 mAP50-95 0.2567 164 ms/img (4 threads) 4.4 MB (74s)
+[17m10s] [8/12] tinyvit-e60-c2 onnx
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`...
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py:148: UserWarning: The tensor attributes self.backbone.net.stages_1.blocks.1.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.4.attn.attention_bias_cache['cpu'], self.backbone.net.stages_1.blocks.0.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.2.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.5.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.0.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.3.attn.attention_bias_cache['cpu'], self.backbone.net.stages_2.blocks.1.attn.attention_bias_cache['cpu'] were assigned during export. Such attributes must be registered as buffers using the `register_buffer` API (https://pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module.register_buffer).
+  next(self.gen)
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+[17m12s]   exported ort-fp32.onnx
+[17m12s]   built int8 dynamic
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.2.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.2.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.3.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.3.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.4.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.4.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.5.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.5.mlp.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1334' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1334' with rank 1
+[17m44s]   built int8 static (QDQ)
+[17m44s]   tinyvit-e60-c2 ort-fp32: evaluating
+[18m00s]     60/300 images
+[18m14s]     120/300 images
+[18m29s]     180/300 images
+[18m44s]     240/300 images
+[18m59s]     300/300 images
+[19m04s]   tinyvit-e60-c2 ort-fp32: mAP50 0.9109 mAP50-95 0.6220 219 ms/img (4 threads) 13.7 MB (80s)
+[19m04s]   tinyvit-e60-c2 ort-int8-dyn: evaluating
+[19m19s]     60/300 images
+[19m34s]     120/300 images
+[19m51s]     180/300 images
+[20m06s]     240/300 images
+[20m24s]     300/300 images
+[20m32s]   tinyvit-e60-c2 ort-int8-dyn: mAP50 0.9093 mAP50-95 0.6208 340 ms/img (4 threads) 8.6 MB (88s)
+[20m32s]   tinyvit-e60-c2 ort-int8-st: evaluating
+[20m44s]     60/300 images
+[20m59s]     120/300 images
+[21m11s]     180/300 images
+[21m23s]     240/300 images
+[21m35s]     300/300 images
+[21m40s]   tinyvit-e60-c2 ort-int8-st: mAP50 0.0696 mAP50-95 0.0329 172 ms/img (4 threads) 4.4 MB (68s)
+[21m40s] [9/12] vit-e60-c1 onnx
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+[21m42s]   exported ort-fp32.onnx
+[21m42s]   built int8 dynamic
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.2.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.2.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.3.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.3.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.4.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.4.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.5.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.5.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.6.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.6.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.7.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.7.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.8.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.8.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.9.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.9.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.10.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.10.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.11.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.11.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1096' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1096' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1096' with rank 1
+[22m04s]   built int8 static (QDQ)
+[22m04s]   vit-e60-c1 ort-fp32: evaluating
+[22m19s]     60/300 images
+[22m33s]     120/300 images
+[22m48s]     180/300 images
+[23m03s]     240/300 images
+[23m17s]     300/300 images
+[23m24s]   vit-e60-c1 ort-fp32: mAP50 0.7795 mAP50-95 0.3779 270 ms/img (4 threads) 26.5 MB (80s)
+[23m24s]   vit-e60-c1 ort-int8-dyn: evaluating
+[23m39s]     60/300 images
+[23m54s]     120/300 images
+[24m12s]     180/300 images
+[24m30s]     240/300 images
+[24m45s]     300/300 images
+[24m53s]   vit-e60-c1 ort-int8-dyn: mAP50 0.7771 mAP50-95 0.3772 288 ms/img (4 threads) 9.9 MB (89s)
+[24m53s]   vit-e60-c1 ort-int8-st: evaluating
+[25m08s]     60/300 images
+[25m23s]     120/300 images
+[25m40s]     180/300 images
+[25m56s]     240/300 images
+[26m12s]     300/300 images
+[26m18s]   vit-e60-c1 ort-int8-st: mAP50 0.5557 mAP50-95 0.2080 250 ms/img (4 threads) 7.2 MB (85s)
+[26m18s] [10/12] vit-e60-c2 onnx
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+[26m20s]   exported ort-fp32.onnx
+[26m20s]   built int8 dynamic
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.2.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.2.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.3.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.3.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.4.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.4.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.5.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.5.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.6.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.6.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.7.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.7.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.8.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.8.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.9.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.9.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.10.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.10.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.11.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.blocks.11.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1096' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1096' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_1096' with rank 1
+[26m45s]   built int8 static (QDQ)
+[26m45s]   vit-e60-c2 ort-fp32: evaluating
+[27m01s]     60/300 images
+[27m17s]     120/300 images
+[27m33s]     180/300 images
+[27m50s]     240/300 images
+[28m06s]     300/300 images
+[28m13s]   vit-e60-c2 ort-fp32: mAP50 0.7816 mAP50-95 0.3741 286 ms/img (4 threads) 26.5 MB (88s)
+[28m13s]   vit-e60-c2 ort-int8-dyn: evaluating
+[28m27s]     60/300 images
+[28m42s]     120/300 images
+[28m57s]     180/300 images
+[29m13s]     240/300 images
+[29m29s]     300/300 images
+[29m36s]   vit-e60-c2 ort-int8-dyn: mAP50 0.7755 mAP50-95 0.3686 286 ms/img (4 threads) 9.9 MB (83s)
+[29m36s]   vit-e60-c2 ort-int8-st: evaluating
+[29m52s]     60/300 images
+[30m06s]     120/300 images
+[30m20s]     180/300 images
+[30m34s]     240/300 images
+[30m48s]     300/300 images
+[30m55s]   vit-e60-c2 ort-int8-st: mAP50 0.5796 mAP50-95 0.2238 243 ms/img (4 threads) 7.2 MB (79s)
+[30m55s] [11/12] pvt-e60-c1 onnx
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+[30m56s]   exported ort-fp32.onnx
+[30m57s]   built int8 dynamic
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.patch_embed.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.downsample.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.downsample.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_654' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_654' with rank 1
+[31m32s]   built int8 static (QDQ)
+[31m32s]   pvt-e60-c1 ort-fp32: evaluating
+[31m53s]     60/300 images
+[32m13s]     120/300 images
+[32m33s]     180/300 images
+[32m52s]     240/300 images
+[33m13s]     300/300 images
+[33m23s]   pvt-e60-c1 ort-fp32: mAP50 0.9324 mAP50-95 0.6253 396 ms/img (4 threads) 7.3 MB (110s)
+[33m23s]   pvt-e60-c1 ort-int8-dyn: evaluating
+[33m42s]     60/300 images
+[34m01s]     120/300 images
+[34m21s]     180/300 images
+[34m42s]     240/300 images
+[35m03s]     300/300 images
+[35m11s]   pvt-e60-c1 ort-int8-dyn: mAP50 0.9292 mAP50-95 0.6219 324 ms/img (4 threads) 4.2 MB (108s)
+[35m11s]   pvt-e60-c1 ort-int8-st: evaluating
+[35m27s]     60/300 images
+[35m44s]     120/300 images
+[36m00s]     180/300 images
+[36m15s]     240/300 images
+[36m31s]     300/300 images
+[36m37s]   pvt-e60-c1 ort-int8-st: mAP50 0.8822 mAP50-95 0.5655 248 ms/img (4 threads) 2.1 MB (86s)
+[36m37s] [12/12] pvt-e60-c2 onnx
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `DenseDetector([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+[36m38s]   exported ort-fp32.onnx
+[36m38s]   built int8 dynamic
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.patch_embed.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_0.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.downsample.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_1.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.downsample.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.0.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.norm1.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.attn.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.blocks.1.norm2.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'backbone.net.stages_2.norm.weight' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_654' with rank 1
+WARNING:root:Axis 1 is out-of-range for weight 'val_654' with rank 1
+[37m06s]   built int8 static (QDQ)
+[37m06s]   pvt-e60-c2 ort-fp32: evaluating
+[37m24s]     60/300 images
+[37m42s]     120/300 images
+[38m00s]     180/300 images
+[38m19s]     240/300 images
+[38m37s]     300/300 images
+[38m45s]   pvt-e60-c2 ort-fp32: mAP50 0.9359 mAP50-95 0.6251 300 ms/img (4 threads) 7.3 MB (99s)
+[38m45s]   pvt-e60-c2 ort-int8-dyn: evaluating
+[39m03s]     60/300 images
+[39m20s]     120/300 images
+[39m37s]     180/300 images
+[39m55s]     240/300 images
+[40m12s]     300/300 images
+[40m20s]   pvt-e60-c2 ort-int8-dyn: mAP50 0.9344 mAP50-95 0.6253 301 ms/img (4 threads) 4.2 MB (95s)
+[40m20s]   pvt-e60-c2 ort-int8-st: evaluating
+[40m35s]     60/300 images
+[40m51s]     120/300 images
+[41m06s]     180/300 images
+[41m21s]     240/300 images
+[41m36s]     300/300 images
+[41m43s]   pvt-e60-c2 ort-int8-st: mAP50 0.8857 mAP50-95 0.5704 249 ms/img (4 threads) 2.1 MB (83s)
+[41m43s] done

@@ -1,0 +1,545 @@
+{
+  "mode": "teacher-ft",
+  "res": 960,
+  "seed": 0,
+  "epochs_requested": 100,
+  "batch": 16,
+  "fraction": 1.0,
+  "teacher": "yolo12n.pt",
+  "arch": "teacher-n",
+  "params": 2603056,
+  "env": {
+    "host": "gpu02",
+    "python": "3.13.18",
+    "torch": "2.11.0+cu128",
+    "device": "0",
+    "torch_threads": 1,
+    "omp_env": "1",
+    "os_cpu_count": 8,
+    "cpu_model": "AMD EPYC 7502P 32-Core Processor",
+    "gpu": "NVIDIA A40",
+    "gpu_mem_gb": 48.0,
+    "gpu_cap": "8.6"
+  },
+  "start_unix": 1795158786.1486568,
+  "wall_seconds": 3223.9,
+  "timing": {
+    "epochs": [
+      {
+        "epoch": 1,
+        "seconds": 84.52,
+        "train_seconds": 69.89
+      },
+      {
+        "epoch": 2,
+        "seconds": 31.36,
+        "train_seconds": 29.08
+      },
+      {
+        "epoch": 3,
+        "seconds": 31.07,
+        "train_seconds": 28.76
+      },
+      {
+        "epoch": 4,
+        "seconds": 31.17,
+        "train_seconds": 28.74
+      },
+      {
+        "epoch": 5,
+        "seconds": 30.92,
+        "train_seconds": 28.69
+      },
+      {
+        "epoch": 6,
+        "seconds": 30.88,
+        "train_seconds": 28.7
+      },
+      {
+        "epoch": 7,
+        "seconds": 31.27,
+        "train_seconds": 29.13
+      },
+      {
+        "epoch": 8,
+        "seconds": 31.47,
+        "train_seconds": 29.23
+      },
+      {
+        "epoch": 9,
+        "seconds": 31.37,
+        "train_seconds": 29.14
+      },
+      {
+        "epoch": 10,
+        "seconds": 30.98,
+        "train_seconds": 28.93
+      },
+      {
+        "epoch": 11,
+        "seconds": 31.22,
+        "train_seconds": 29.03
+      },
+      {
+        "epoch": 12,
+        "seconds": 31.45,
+        "train_seconds": 29.28
+      },
+      {
+        "epoch": 13,
+        "seconds": 31.4,
+        "train_seconds": 29.36
+      },
+      {
+        "epoch": 14,
+        "seconds": 31.58,
+        "train_seconds": 29.42
+      },
+      {
+        "epoch": 15,
+        "seconds": 31.73,
+        "train_seconds": 29.41
+      },
+      {
+        "epoch": 16,
+        "seconds": 31.56,
+        "train_seconds": 29.34
+      },
+      {
+        "epoch": 17,
+        "seconds": 31.85,
+        "train_seconds": 29.7
+      },
+      {
+        "epoch": 18,
+        "seconds": 31.74,
+        "train_seconds": 29.63
+      },
+      {
+        "epoch": 19,
+        "seconds": 31.6,
+        "train_seconds": 29.5
+      },
+      {
+        "epoch": 20,
+        "seconds": 31.55,
+        "train_seconds": 29.48
+      },
+      {
+        "epoch": 21,
+        "seconds": 31.87,
+        "train_seconds": 29.79
+      },
+      {
+        "epoch": 22,
+        "seconds": 31.75,
+        "train_seconds": 29.7
+      },
+      {
+        "epoch": 23,
+        "seconds": 31.78,
+        "train_seconds": 29.69
+      },
+      {
+        "epoch": 24,
+        "seconds": 31.74,
+        "train_seconds": 29.55
+      },
+      {
+        "epoch": 25,
+        "seconds": 31.67,
+        "train_seconds": 29.61
+      },
+      {
+        "epoch": 26,
+        "seconds": 31.66,
+        "train_seconds": 29.56
+      },
+      {
+        "epoch": 27,
+        "seconds": 31.48,
+        "train_seconds": 29.43
+      },
+      {
+        "epoch": 28,
+        "seconds": 31.54,
+        "train_seconds": 29.51
+      },
+      {
+        "epoch": 29,
+        "seconds": 31.8,
+        "train_seconds": 29.72
+      },
+      {
+        "epoch": 30,
+        "seconds": 31.95,
+        "train_seconds": 29.67
+      },
+      {
+        "epoch": 31,
+        "seconds": 31.76,
+        "train_seconds": 29.48
+      },
+      {
+        "epoch": 32,
+        "seconds": 31.49,
+        "train_seconds": 29.44
+      },
+      {
+        "epoch": 33,
+        "seconds": 31.58,
+        "train_seconds": 29.52
+      },
+      {
+        "epoch": 34,
+        "seconds": 31.74,
+        "train_seconds": 29.65
+      },
+      {
+        "epoch": 35,
+        "seconds": 31.53,
+        "train_seconds": 29.5
+      },
+      {
+        "epoch": 36,
+        "seconds": 31.85,
+        "train_seconds": 29.67
+      },
+      {
+        "epoch": 37,
+        "seconds": 31.83,
+        "train_seconds": 29.78
+      },
+      {
+        "epoch": 38,
+        "seconds": 31.87,
+        "train_seconds": 29.63
+      },
+      {
+        "epoch": 39,
+        "seconds": 31.92,
+        "train_seconds": 29.74
+      },
+      {
+        "epoch": 40,
+        "seconds": 31.88,
+        "train_seconds": 29.68
+      },
+      {
+        "epoch": 41,
+        "seconds": 31.58,
+        "train_seconds": 29.52
+      },
+      {
+        "epoch": 42,
+        "seconds": 31.54,
+        "train_seconds": 29.49
+      },
+      {
+        "epoch": 43,
+        "seconds": 31.75,
+        "train_seconds": 29.46
+      },
+      {
+        "epoch": 44,
+        "seconds": 31.63,
+        "train_seconds": 29.58
+      },
+      {
+        "epoch": 45,
+        "seconds": 31.5,
+        "train_seconds": 29.47
+      },
+      {
+        "epoch": 46,
+        "seconds": 31.67,
+        "train_seconds": 29.55
+      },
+      {
+        "epoch": 47,
+        "seconds": 31.55,
+        "train_seconds": 29.52
+      },
+      {
+        "epoch": 48,
+        "seconds": 31.66,
+        "train_seconds": 29.57
+      },
+      {
+        "epoch": 49,
+        "seconds": 31.63,
+        "train_seconds": 29.57
+      },
+      {
+        "epoch": 50,
+        "seconds": 31.59,
+        "train_seconds": 29.56
+      },
+      {
+        "epoch": 51,
+        "seconds": 31.67,
+        "train_seconds": 29.57
+      },
+      {
+        "epoch": 52,
+        "seconds": 31.84,
+        "train_seconds": 29.77
+      },
+      {
+        "epoch": 53,
+        "seconds": 31.69,
+        "train_seconds": 29.6
+      },
+      {
+        "epoch": 54,
+        "seconds": 31.55,
+        "train_seconds": 29.49
+      },
+      {
+        "epoch": 55,
+        "seconds": 31.49,
+        "train_seconds": 29.41
+      },
+      {
+        "epoch": 56,
+        "seconds": 31.71,
+        "train_seconds": 29.68
+      },
+      {
+        "epoch": 57,
+        "seconds": 31.72,
+        "train_seconds": 29.57
+      },
+      {
+        "epoch": 58,
+        "seconds": 31.57,
+        "train_seconds": 29.51
+      },
+      {
+        "epoch": 59,
+        "seconds": 31.56,
+        "train_seconds": 29.55
+      },
+      {
+        "epoch": 60,
+        "seconds": 31.59,
+        "train_seconds": 29.51
+      },
+      {
+        "epoch": 61,
+        "seconds": 31.57,
+        "train_seconds": 29.58
+      },
+      {
+        "epoch": 62,
+        "seconds": 31.7,
+        "train_seconds": 29.59
+      },
+      {
+        "epoch": 63,
+        "seconds": 31.6,
+        "train_seconds": 29.59
+      },
+      {
+        "epoch": 64,
+        "seconds": 31.63,
+        "train_seconds": 29.58
+      },
+      {
+        "epoch": 65,
+        "seconds": 31.62,
+        "train_seconds": 29.61
+      },
+      {
+        "epoch": 66,
+        "seconds": 31.7,
+        "train_seconds": 29.65
+      },
+      {
+        "epoch": 67,
+        "seconds": 31.64,
+        "train_seconds": 29.63
+      },
+      {
+        "epoch": 68,
+        "seconds": 31.57,
+        "train_seconds": 29.52
+      },
+      {
+        "epoch": 69,
+        "seconds": 31.87,
+        "train_seconds": 29.5
+      },
+      {
+        "epoch": 70,
+        "seconds": 31.73,
+        "train_seconds": 29.69
+      },
+      {
+        "epoch": 71,
+        "seconds": 31.57,
+        "train_seconds": 29.4
+      },
+      {
+        "epoch": 72,
+        "seconds": 31.65,
+        "train_seconds": 29.58
+      },
+      {
+        "epoch": 73,
+        "seconds": 31.81,
+        "train_seconds": 29.72
+      },
+      {
+        "epoch": 74,
+        "seconds": 31.83,
+        "train_seconds": 29.66
+      },
+      {
+        "epoch": 75,
+        "seconds": 31.54,
+        "train_seconds": 29.45
+      },
+      {
+        "epoch": 76,
+        "seconds": 31.63,
+        "train_seconds": 29.5
+      },
+      {
+        "epoch": 77,
+        "seconds": 31.68,
+        "train_seconds": 29.46
+      },
+      {
+        "epoch": 78,
+        "seconds": 31.56,
+        "train_seconds": 29.5
+      },
+      {
+        "epoch": 79,
+        "seconds": 31.58,
+        "train_seconds": 29.56
+      },
+      {
+        "epoch": 80,
+        "seconds": 31.57,
+        "train_seconds": 29.52
+      },
+      {
+        "epoch": 81,
+        "seconds": 44.44,
+        "train_seconds": 42.29
+      },
+      {
+        "epoch": 82,
+        "seconds": 30.6,
+        "train_seconds": 28.55
+      },
+      {
+        "epoch": 83,
+        "seconds": 30.88,
+        "train_seconds": 28.76
+      },
+      {
+        "epoch": 84,
+        "seconds": 30.96,
+        "train_seconds": 28.84
+      },
+      {
+        "epoch": 85,
+        "seconds": 30.93,
+        "train_seconds": 28.83
+      },
+      {
+        "epoch": 86,
+        "seconds": 30.89,
+        "train_seconds": 28.77
+      },
+      {
+        "epoch": 87,
+        "seconds": 30.75,
+        "train_seconds": 28.74
+      },
+      {
+        "epoch": 88,
+        "seconds": 30.87,
+        "train_seconds": 28.85
+      },
+      {
+        "epoch": 89,
+        "seconds": 30.87,
+        "train_seconds": 28.79
+      },
+      {
+        "epoch": 90,
+        "seconds": 30.92,
+        "train_seconds": 28.91
+      },
+      {
+        "epoch": 91,
+        "seconds": 30.97,
+        "train_seconds": 28.92
+      },
+      {
+        "epoch": 92,
+        "seconds": 31.06,
+        "train_seconds": 28.91
+      },
+      {
+        "epoch": 93,
+        "seconds": 30.91,
+        "train_seconds": 28.81
+      },
+      {
+        "epoch": 94,
+        "seconds": 30.93,
+        "train_seconds": 28.89
+      },
+      {
+        "epoch": 95,
+        "seconds": 30.79,
+        "train_seconds": 28.76
+      },
+      {
+        "epoch": 96,
+        "seconds": 30.91,
+        "train_seconds": 28.73
+      },
+      {
+        "epoch": 97,
+        "seconds": 30.9,
+        "train_seconds": 28.83
+      },
+      {
+        "epoch": 98,
+        "seconds": 30.87,
+        "train_seconds": 28.86
+      },
+      {
+        "epoch": 99,
+        "seconds": 30.7,
+        "train_seconds": 28.68
+      },
+      {
+        "epoch": 100,
+        "seconds": 30.96,
+        "train_seconds": 28.82
+      },
+      {
+        "epoch": 101,
+        "seconds": 10.48,
+        "train_seconds": -2.13
+      }
+    ]
+  },
+  "median_epoch_seconds": 31.57,
+  "median_train_seconds": 29.5,
+  "train_images_per_s": 91.53,
+  "final": {
+    "metrics/precision(B)": 0.91155,
+    "metrics/recall(B)": 0.83056,
+    "metrics/mAP50(B)": 0.90331,
+    "metrics/mAP50-95(B)": 0.67736
+  },
+  "epochs_done": 100
+}

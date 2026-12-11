@@ -1,0 +1,45 @@
+metric,model,value,trend,residual,z
+mAP50_95,"Grid CNN, dense head, no flips/rotations",0.2437,0.231,0.0127,0.2614
+mAP50_95,"Grid CNN, dense head",0.4147,0.4632,-0.0486,-0.9987
+mAP50_95,Plain ViT-tiny,0.3754,0.4856,-0.1101,-2.2653
+mAP50_95,"TinyViT-5M, from scratch",0.5778,0.5724,0.0054,0.1112
+mAP50_95,"TinyViT-5M, no flips/rotations",0.5679,0.5935,-0.0256,-0.5273
+mAP50_95,TinyViT-5M,0.6232,0.6264,-0.0031,-0.0645
+mAP50_95,PVTv2-b0,0.6244,0.651,-0.0267,-0.5486
+mAP50_95,"DEIMv2 Pico, default lr",0.4533,0.4057,0.0477,0.9807
+mAP50_95,"DEIMv2 Pico, 5x lr",0.5836,0.5485,0.0351,0.7224
+mAP50_95,YOLO11n,0.62,0.5597,0.0603,1.2407
+mAP50_95,YOLO12n,0.66,0.6071,0.0529,1.0881
+P,"Grid CNN, dense head, no flips/rotations",0.6494,0.6276,0.0219,1.3115
+P,"Grid CNN, dense head",0.7667,0.7944,-0.0277,-1.6625
+P,Plain ViT-tiny,0.7898,0.8104,-0.0206,-1.2364
+P,"TinyViT-5M, from scratch",0.8935,0.8728,0.0207,1.2424
+P,"TinyViT-5M, no flips/rotations",0.9033,0.888,0.0153,0.9158
+P,TinyViT-5M,0.9227,0.9116,0.0111,0.6678
+P,PVTv2-b0,0.9191,0.9293,-0.0102,-0.6147
+P,"DEIMv2 Pico, default lr",0.7349,0.7531,-0.0182,-1.0901
+P,"DEIMv2 Pico, 5x lr",0.8669,0.8557,0.0112,0.6739
+P,YOLO11n,0.866,0.8637,0.0023,0.1381
+P,YOLO12n,0.892,0.8978,-0.0058,-0.3459
+R,"Grid CNN, dense head, no flips/rotations",0.5111,0.5161,-0.005,-0.3468
+R,"Grid CNN, dense head",0.712,0.7074,0.0046,0.3239
+R,Plain ViT-tiny,0.75,0.7258,0.0242,1.6866
+R,"TinyViT-5M, from scratch",0.7722,0.7973,-0.0251,-1.7481
+R,"TinyViT-5M, no flips/rotations",0.8069,0.8147,-0.0078,-0.5408
+R,TinyViT-5M,0.8287,0.8418,-0.0131,-0.9096
+R,PVTv2-b0,0.8676,0.8621,0.0055,0.3832
+R,"DEIMv2 Pico, default lr",0.6583,0.66,-0.0017,-0.115
+R,"DEIMv2 Pico, 5x lr",0.7676,0.7777,-0.0101,-0.7008
+R,YOLO11n,0.79,0.7868,0.0032,0.2195
+R,YOLO12n,0.851,0.8259,0.0251,1.7479
+F1,"Grid CNN, dense head, no flips/rotations",0.572,0.5658,0.0062,1.0741
+F1,"Grid CNN, dense head",0.7384,0.7476,-0.0093,-1.605
+F1,Plain ViT-tiny,0.7692,0.7651,0.0041,0.7084
+F1,"TinyViT-5M, from scratch",0.8284,0.8331,-0.0047,-0.8085
+F1,"TinyViT-5M, no flips/rotations",0.8523,0.8496,0.0027,0.4638
+F1,TinyViT-5M,0.8732,0.8754,-0.0022,-0.3771
+F1,PVTv2-b0,0.8926,0.8947,-0.0021,-0.3606
+F1,"DEIMv2 Pico, default lr",0.6945,0.7026,-0.0081,-1.3963
+F1,"DEIMv2 Pico, 5x lr",0.8142,0.8144,-0.0002,-0.0432
+F1,YOLO11n,0.826,0.8232,0.0028,0.4909
+F1,YOLO12n,0.871,0.8603,0.0107,1.8534
