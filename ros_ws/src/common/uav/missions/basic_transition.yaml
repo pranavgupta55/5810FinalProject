@@ -1,0 +1,34 @@
+modes:
+  start:
+    mode: uav.vtol.TakeoffMode
+    params:
+      takeoff_type: vertical
+    transitions:
+      complete: transition_to_fw
+
+  transition_to_fw:
+    mode: uav.vtol.TransitionMode
+    params:
+      to_mode: FW
+    transitions:
+      complete: gps
+
+  gps:
+    mode: uav.NavGPSMode
+    params:
+      coordinates:
+        - [[5, 10, -10], 1, LOCAL]
+        - [[10, 20, -10], 1, LOCAL]
+        - [[-5, 0, -10], 1, LOCAL]
+    transitions:
+      complete: transition_to_mc
+
+  transition_to_mc:
+    mode: uav.vtol.TransitionMode
+    params:
+      to_mode: MC
+    transitions:
+      complete: land
+
+  land:
+    mode: uav.LandingMode

@@ -1,0 +1,10 @@
+camera:
+  output_width: 1280
+  parameters:
+    format: RGB888
+
+plugins:
+  active:
+    - vision::AprilTagPlugin
+  parameters:
+    debug_image_rate: 5.0

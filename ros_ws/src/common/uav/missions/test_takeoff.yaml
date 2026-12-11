@@ -1,0 +1,17 @@
+modes:
+  start:
+    mode: uav.vtol.TakeoffMode
+    params:
+      takeoff_type: horizontal
+    transitions:
+      complete: transition_to_mc
+
+  transition_to_mc:
+    mode: uav.vtol.TransitionMode
+    params:
+      to_mode: MC
+    transitions:
+      complete: land
+
+  land:
+    mode: uav.LandingMode
